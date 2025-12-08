@@ -2,9 +2,9 @@
   <img src="./assets/header.gif" width="100%" style="border-radius: 10px;" alt="Workstation Animation" />
 </div>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00B4DB,0083B0&height=120&section=header&text=Ashwin%20Rajan&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Architecting%20Multi-Agent%20Systems%20%26%20Scalable%20AI&descAlignY=60&descAlign=50" />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&text=&fontSize=1&animation=fadeIn&fontAlignY=35&desc=AI%20Researcher%20%7C%20Builder%20%7C%20Innovator&descAlignY=50&descAlign=75" />
+</p>
 
 <div align="center">
   <img src="./assets/banner.png" width="100%" alt="AI Researcher | Builder | Innovator" />
