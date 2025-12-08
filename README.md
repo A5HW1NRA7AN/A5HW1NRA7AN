@@ -6,9 +6,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&text=&fontSize=1&animation=fadeIn&fontAlignY=35&desc=AI%20Researcher%20%7C%20Builder%20%7C%20Innovator&descAlignY=50&descAlign=75" />
 </p>
 
-<div align="center">
+<!-- <div align="center">
   <img src="./assets/banner.png" width="100%" alt="AI Researcher | Builder | Innovator" />
-</div>
+</div> -->
 
 ---
 
@@ -19,7 +19,7 @@
 > Currently, I am applying my skills as an **Intern at CazeLabs**, where I deploy scalable models on Azure and build Vector Database architectures. I also have experience engineering **Model Context Protocol (MCP)** servers and automating business workflows from my time at **Comorin Consulting**.
 
 - 🎓 **Education:** MSc in Artificial Intelligence & Machine Learning
-- 💼 **Current Role:** AI Solution Developer Intern @ **CazeLabs**
+- 💼 **Experience:** AI Solution Developer Intern @ **CazeLabs** AI/ML Engineer Intern @  **Comorin Consulting Services**
 - 🔬 **Research Focus:** Multi-Agent Systems (CrewAI/AutoGen), Medical LLMs, and Dynamic Optimization
 - 🛠️ **Tech Stack:** Python, FastAPI, Docker, KubeFlow, LangChain, CrewAI
 
