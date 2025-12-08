@@ -105,13 +105,13 @@
 <div align="center">
 
 **Languages** <br>
-[cite_start]<img src="https://skillicons.dev/icons?i=python,r,sql" /> [cite: 55]
+[cite_start]<img src="https://skillicons.dev/icons?i=python,r,sql" />
 
 **AI & Machine Learning** <br>
-[cite_start]<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,pandas,numpy" /> <img src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/> [cite: 56, 58]
+[cite_start]<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,pandas,numpy" /> <img src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 
 **Cloud, Databases & DevOps** <br>
-[cite_start]<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,mysql,postgres,mongodb,redis,git,postman" /> [cite: 59, 60]
+[cite_start]<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,mysql,postgres,mongodb,redis,git,postman" /> 
 
 </div>
 
