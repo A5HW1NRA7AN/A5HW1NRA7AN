@@ -104,7 +104,7 @@
 
 **Languages**
 <br>
-<img src="https://skillicons.dev/icons?i=py,java,r,js,html,css,b" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=py,java,r,js,html,css" alt="Languages" />
 
 **AI & Machine Learning**
 <br>
