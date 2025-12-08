@@ -18,12 +18,12 @@
 
 > I am an **AI Solution Developer** and **Researcher** currently pursuing my **MSc in AI & ML** at **CHRIST University**. I specialize in building production-grade **Agentic Workflows** and **RAG architectures**.
 >
-> [cite_start]Currently, I am applying my skills as an **Intern at CazeLabs**, where I deploy scalable models on Azure and build Vector Database architectures[cite: 7, 8, 13, 14]. [cite_start]I also have experience engineering **Model Context Protocol (MCP)** servers and automating business workflows from my time at **Comorin Consulting**[cite: 17, 21].
+> Currently, I am applying my skills towards projects, where I deploy scalable models on Azure and build Vector Database architectures. I also have experience engineering **Model Context Protocol (MCP)** servers and automating business workflows.
 
-- [cite_start]🎓 **Education:** MSc in Artificial Intelligence & Machine Learning [cite: 4]
-- [cite_start]💼 **Current Role:** AI Solution Developer Intern @ **CazeLabs** [cite: 7, 8]
+- 🎓 **Education:** MSc in Artificial Intelligence & Machine Learning
+- 💼 **Experience:** AI Solution Developer Intern @ **CazeLabs** & AI/ML Engineer Intern @ **Comorin Consulting Services**
 - 🔬 **Research Focus:** Multi-Agent Systems (CrewAI/AutoGen), Medical LLMs, and Dynamic Optimization
-- [cite_start]🛠️ **Tech Stack:** Python, FastAPI, Docker, KubeFlow, LangChain, CrewAI [cite: 25, 33]
+- 🛠️ **Tech Stack:** Python, SQL, FastAPI, Docker, KubeFlow, LangChain, CrewAI, 
 
 ---
 
@@ -89,13 +89,13 @@
 
 ## 🧪 Research & Publications
 
-- [cite_start]📄 **Integrating AI and ML Techniques for Dynamic Air-Fuel Ratio Optimisation** [cite: 43]
+- 📄 **Integrating AI and ML Techniques for Dynamic Air-Fuel Ratio Optimisation**
   *Published Research* | Investigated ML models to optimize Internal Combustion Engines.
 
-- [cite_start]🗣️ **AI-Driven Multilingual CCaaS Platform** [cite: 44]
+- 🗣️ **AI-Driven Multilingual CCaaS Platform**
   *Domain-Agnostic Call Centres* | Developed a system for live sentiment analysis and multilingual support.
 
-- [cite_start]🧘 **AlignAware: Body Movement Tracking** [cite: 45]
+- 🧘 **AlignAware: Body Movement Tracking**
   *Posture Rating System* | Utilized OpenPose for real-time body movement analysis.
 
 ---
@@ -105,7 +105,7 @@
 <div align="center">
 
 **Languages** <br>
-[cite_start]<img src="https://skillicons.dev/icons?i=python,java,r,sql" /> [cite: 55]
+[cite_start]<img src="https://skillicons.dev/icons?i=python,r,sql" /> [cite: 55]
 
 **AI & Machine Learning** <br>
 [cite_start]<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,pandas,numpy" /> <img src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/> [cite: 56, 58]
