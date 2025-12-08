@@ -7,9 +7,7 @@
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=333333&center=true&vCenter=true&random=false&width=600&lines=AI+Solution+Developer;Agentic+Workflow+Architect;RAG+%26+LLM+Specialist;Open+Source+Builder" alt="Typing SVG" />
-  </a>
+  <img src="./assets/banner.png" width="100%" alt="AI Researcher | Builder | Innovator" />
 </div>
 
 ---
@@ -18,12 +16,12 @@
 
 > I am an **AI Solution Developer** and **Researcher** currently pursuing my **MSc in AI & ML** at **CHRIST University**. I specialize in building production-grade **Agentic Workflows** and **RAG architectures**.
 >
-> Currently, I am applying my skills towards projects, where I deploy scalable models on Azure and build Vector Database architectures. I also have experience engineering **Model Context Protocol (MCP)** servers and automating business workflows.
+> Currently, I am applying my skills as an **Intern at CazeLabs**, where I deploy scalable models on Azure and build Vector Database architectures. I also have experience engineering **Model Context Protocol (MCP)** servers and automating business workflows from my time at **Comorin Consulting**.
 
 - 🎓 **Education:** MSc in Artificial Intelligence & Machine Learning
-- 💼 **Experience:** AI Solution Developer Intern @ **CazeLabs** & AI/ML Engineer Intern @ **Comorin Consulting Services**
+- 💼 **Current Role:** AI Solution Developer Intern @ **CazeLabs**
 - 🔬 **Research Focus:** Multi-Agent Systems (CrewAI/AutoGen), Medical LLMs, and Dynamic Optimization
-- 🛠️ **Tech Stack:** Python, SQL, FastAPI, Docker, KubeFlow, LangChain, CrewAI, 
+- 🛠️ **Tech Stack:** Python, FastAPI, Docker, KubeFlow, LangChain, CrewAI
 
 ---
 
@@ -39,7 +37,7 @@
   </thead>
   <tbody>
     <tr>
-      [cite_start]<td><b>Echo-CRM</b><br><i>AI-Powered Call Center Agent</i><br>Integrates Voice (Whisper) & Sentiment Analysis to route calls intelligently. [cite: 25]</td>
+      <td><b>Echo-CRM</b><br><i>AI-Powered Call Center Agent</i><br>Integrates Voice (Whisper) & Sentiment Analysis to route calls intelligently.</td>
       <td>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
         <img src="https://img.shields.io/badge/n8n-FF6F00?style=flat-square&logo=n8n&logoColor=white"/>
@@ -50,7 +48,7 @@
       </td>
     </tr>
     <tr>
-      [cite_start]<td><b>Medical Copilot</b><br><i>Clinical Data Platform (RAG)</i><br>Multimodal agent merging patient records with AI insights for diagnostic support. [cite: 29]</td>
+      <td><b>Medical Copilot</b><br><i>Clinical Data Platform (RAG)</i><br>Multimodal agent merging patient records with AI insights for diagnostic support.</td>
       <td>
         <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
         <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
@@ -61,7 +59,7 @@
       </td>
     </tr>
     <tr>
-      [cite_start]<td><b>Emergency Forecasting</b><br><i>Real-Time Medical Prediction</i><br>Orchestrated end-to-end agentic workflow using CrewAI & SDOH signals. [cite: 33, 35]</td>
+      <td><b>Emergency Forecasting</b><br><i>Real-Time Medical Prediction</i><br>Orchestrated end-to-end agentic workflow using CrewAI & SDOH signals.</td>
       <td>
         <img src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square"/>
         <img src="https://img.shields.io/badge/KubeFlow-005571?style=flat-square&logo=kubeflow&logoColor=white"/>
@@ -72,7 +70,7 @@
       </td>
     </tr>
      <tr>
-      [cite_start]<td><b>Email Response Agent</b><br><i>Multi-Agent Automation</i><br>CrewAI-driven assistant with persistent memory for CRM context. [cite: 38, 40]</td>
+      <td><b>Email Response Agent</b><br><i>Multi-Agent Automation</i><br>CrewAI-driven assistant with persistent memory for CRM context.</td>
       <td>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
@@ -104,14 +102,17 @@
 
 <div align="center">
 
-**Languages** <br>
-[cite_start]<img src="https://skillicons.dev/icons?i=python,r,sql" />
+**Languages**
+<br>
+<img src="https://skillicons.dev/icons?i=py,java,r,js,html,css,b" alt="Languages" />
 
-**AI & Machine Learning** <br>
-[cite_start]<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,pandas,numpy" /> <img src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+**AI & Machine Learning**
+<br>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="AI/ML" />
 
-**Cloud, Databases & DevOps** <br>
-[cite_start]<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,mysql,postgres,mongodb,redis,git,postman" /> 
+**Cloud, Databases & DevOps**
+<br>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,mysql,postgres,mongodb,redis,git,linux,vercel,postman,vscode" alt="Cloud/DevOps" />
 
 </div>
 
@@ -120,8 +121,11 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=A5HWINRA7AN&show_icons=true&theme=buefy&hide_border=true&count_private=true" alt="Ashwin's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A5HWINRA7AN&layout=compact&theme=buefy&hide_border=true&langs_count=6" alt="Top Languages" />
+
+![Ashwin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=A5HWINRA7AN&show_icons=true&theme=buefy&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=A5HWINRA7AN&layout=compact&theme=buefy&hide_border=true&langs_count=6)
+
 </div>
 
 ---
