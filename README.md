@@ -16,10 +16,10 @@
 
 > I am an **AI Solution Developer** and **Researcher** currently pursuing my **MSc in AI & ML** at **CHRIST University**. I specialize in building production-grade **Agentic Workflows** and **RAG architectures**.
 >
-> Currently, I am applying my skills as an **Intern at CazeLabs**, where I deploy scalable models on Azure and build Vector Database architectures. I also have experience engineering **Model Context Protocol (MCP)** servers and automating business workflows from my time at **Comorin Consulting**.
+> Currently, I am applying my skills as an **Intern at Centre for Open Societal Systems**, where I deploy scalable models on Azure and build Vector Database architectures. I also have experience engineering **Model Context Protocol (MCP)** servers and automating business workflows from my time at **Comorin Consulting**.
 
 - 🎓 **Education:** MSc in Artificial Intelligence & Machine Learning
-- 💼 **Experience:** AI Solution Developer Intern @ **CazeLabs** AI/ML Engineer Intern @  **Comorin Consulting Services**
+- 💼 **Experience:** Software Developer Intern @ **Centre for Open Societal Systems** AI Solution Developer Intern @ **CazeLabs** AI/ML Engineer Intern @  **Comorin Consulting Services**
 - 🔬 **Research Focus:** Multi-Agent Systems (CrewAI/AutoGen), Medical LLMs, and Dynamic Optimization
 - 🛠️ **Tech Stack:** Python, FastAPI, Docker, KubeFlow, LangChain, CrewAI
 
