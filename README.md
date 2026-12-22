@@ -14,87 +14,11 @@
 
 ## 👋 About Me
 
-> I am an **AI Solution Developer** and **Researcher** currently pursuing my **MSc in AI & ML** at **CHRIST University**. I specialize in building production-grade **Agentic Workflows** and **RAG architectures**.
+> I am an **Engineer** and **Researcher** at heart. I specialize in building production-grade workflows which work at scale.
 >
-> Currently, I am applying my skills as an **Intern at Centre for Open Societal Systems**, where I deploy scalable models on Azure and build Vector Database architectures. I also have experience engineering **Model Context Protocol (MCP)** servers and automating business workflows from my time at **Comorin Consulting**.
+> Currently, I am applying my skills at **Centre for Open Societal Systems**, where I build and deploy scalable Digital Public Infrastructure and Digital Public Goods. I also have experience engineering Agentic Workflows building evaluation pipelines and automating business workflows.
 
-- 🎓 **Education:** MSc in Artificial Intelligence & Machine Learning
-- 💼 **Experience:** Software Developer Intern @ **Centre for Open Societal Systems** AI Solution Developer Intern @ **CazeLabs** AI/ML Engineer Intern @  **Comorin Consulting Services**
-- 🔬 **Research Focus:** Multi-Agent Systems (CrewAI/AutoGen), Medical LLMs, and Dynamic Optimization
-- 🛠️ **Tech Stack:** Python, FastAPI, Docker, KubeFlow, LangChain, CrewAI
-
----
-
-## 🚀 Featured Projects
-
-<table align="center">
-  <thead align="center">
-    <tr>
-      <td width="30%"><b>📘 Project</b></td>
-      <td width="50%"><b>🛠 Tech Stack</b></td>
-      <td width="20%"><b>🔗 Links</b></td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Echo-CRM</b><br><i>AI-Powered Call Center Agent</i><br>Integrates Voice (Whisper) & Sentiment Analysis to route calls intelligently.</td>
-      <td>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/n8n-FF6F00?style=flat-square&logo=n8n&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      </td>
-      <td>
-        <a href="https://github.com/A5HWINRA7AN"><img src="https://img.shields.io/badge/View-Code-blue?style=for-the-badge&logo=github"/></a>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Medical Copilot</b><br><i>Clinical Data Platform (RAG)</i><br>Multimodal agent merging patient records with AI insights for diagnostic support.</td>
-      <td>
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Postgres-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-      </td>
-      <td>
-        <a href="https://github.com/A5HWINRA7AN"><img src="https://img.shields.io/badge/View-Code-blue?style=for-the-badge&logo=github"/></a>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Emergency Forecasting</b><br><i>Real-Time Medical Prediction</i><br>Orchestrated end-to-end agentic workflow using CrewAI & SDOH signals.</td>
-      <td>
-        <img src="https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square"/>
-        <img src="https://img.shields.io/badge/KubeFlow-005571?style=flat-square&logo=kubeflow&logoColor=white"/>
-        <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square"/>
-      </td>
-      <td>
-        <a href="https://github.com/A5HWINRA7AN"><img src="https://img.shields.io/badge/View-Code-blue?style=for-the-badge&logo=github"/></a>
-      </td>
-    </tr>
-     <tr>
-      <td><b>Email Response Agent</b><br><i>Multi-Agent Automation</i><br>CrewAI-driven assistant with persistent memory for CRM context.</td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/REST_API-000000?style=flat-square"/>
-      </td>
-      <td>
-        <a href="https://github.com/A5HWINRA7AN"><img src="https://img.shields.io/badge/View-Code-blue?style=for-the-badge&logo=github"/></a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## 🧪 Research & Publications
-
-- 📄 **Integrating AI and ML Techniques for Dynamic Air-Fuel Ratio Optimisation**
-  *Published Research* | Investigated ML models to optimize Internal Combustion Engines.
-
-- 🗣️ **AI-Driven Multilingual CCaaS Platform**
-  *Domain-Agnostic Call Centres* | Developed a system for live sentiment analysis and multilingual support.
-
-- 🧘 **AlignAware: Body Movement Tracking**
-  *Posture Rating System* | Utilized OpenPose for real-time body movement analysis.
+I love Open Source
 
 ---
 
@@ -118,18 +42,6 @@
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![Ashwin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=A5HWINRA7AN&show_icons=true&theme=buefy&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=A5HWINRA7AN&layout=compact&theme=buefy&hide_border=true&langs_count=6)
-
-</div>
-
----
-
 <div align="center">
   
 ## 💬 Let's Connect
@@ -144,10 +56,6 @@
    <a href="https://github.com/A5HWINRA7AN">
     <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=A5HWINRA7AN&label=Profile%20Views&color=0083B0&style=flat-square" alt="Profile Views" />
 </p>
 
 </div>
